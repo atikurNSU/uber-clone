@@ -1,0 +1,38 @@
+{
+ "user": "Shafi",
+ "from": "University Gate",
+ "to": "Cricket Stadium",
+ "kind": "Car",
+ "trips": [
+  {
+   "id": "my22vit7mkf",
+   "from": "University Gate",
+   "to": "Cricket Stadium",
+   "kind": "Car",
+   "fare": 426.15384615384613,
+   "r": 5,
+   "date": "2026-12-24",
+   "state": "Completed"
+  },
+  {
+   "id": "a",
+   "from": "Airport",
+   "to": "University Gate",
+   "kind": "XL",
+   "fare": 415,
+   "r": 5,
+   "date": "2026-12-22",
+   "state": "Completed"
+  },
+  {
+   "id": "b",
+   "from": "Tech Hub",
+   "to": "Lake Park",
+   "kind": "Bike",
+   "fare": 121,
+   "r": 4,
+   "date": "2026-12-18",
+   "state": "Completed"
+  }
+ ]
+}
