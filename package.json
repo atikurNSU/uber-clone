@@ -4,6 +4,7 @@
   "private": true,
   "description": "Sign in with a name, set a pick-up and drop-off, compare fares and follow the driver on a simulated map.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"

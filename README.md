@@ -48,4 +48,6 @@ Owner: [atikurNSU](https://github.com/atikurNSU)
 
 The city, drivers and fares are made up, and there are no real payments. The sign-in only asks for a name, so it is not account security.
 
-The original project used Java, MySQL and the Google Maps API. That original code is not in this repository.
+## License
+
+[MIT](LICENSE)
